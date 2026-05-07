@@ -1,0 +1,15 @@
+[
+  { "id": 1, "text": "Que tengas un día lleno de luz.", "author": "anónimo" },
+  { "id": 2, "text": "Sos más fuerte de lo que creés.", "author": "anónimo" },
+  {
+    "id": 3,
+    "text": "Cada paso cuenta, aunque sea pequeño.",
+    "author": "anónimo"
+  },
+  { "id": 4, "text": "Hoy es un buen día para empezar.", "author": "anónimo" },
+  {
+    "id": 5,
+    "text": "Alguien en el mundo está pensando en vos.",
+    "author": "anónimo"
+  }
+]
