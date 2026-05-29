@@ -1,15 +1,62 @@
 [
-  { "id": 1, "text": "Que tengas un día lleno de luz.", "author": "anónimo" },
-  { "id": 2, "text": "Sos más fuerte de lo que creés.", "author": "anónimo" },
+  {
+    "id": 1,
+    "text": "A reasonable man is one who adapts to the world around him. The unreasonable man expects the world to adapt to him. Therefore, all progress is made by unreasonable men.",
+    "author": "Unknown"
+  },
+  {
+    "id": 2,
+    "text": "In the end, you are the person you will spend the rest of your life with. Why not strengthen the relationship with your best self, truly get to know yourself, discover your genius, and begin a lifelong romance with your noblest nature?",
+    "author": "Unknown"
+  },
   {
     "id": 3,
-    "text": "Cada paso cuenta, aunque sea pequeño.",
-    "author": "anónimo"
+    "text": "I only surround myself with people who inspire my joy, bring me peace, and encourage me to become a better man. Life is far too valuable to waste on people who do not understand you, who are not on the same wavelength, who have different values and lower standards than yours, and who have a different mental, emotional, physical, and spiritual mindset. It is a small miracle to see how powerfully and deeply our environment and influences shape the productivity and impact we create.",
+    "author": "Unknown"
   },
-  { "id": 4, "text": "Hoy es un buen día para empezar.", "author": "anónimo" },
+  {
+    "id": 4,
+    "text": "There are three paths to failure: not teaching what you know, not practicing what you teach, and not asking about what you do not know.",
+    "author": "Unknown"
+  },
   {
     "id": 5,
-    "text": "Alguien en el mundo está pensando en vos.",
-    "author": "anónimo"
+    "text": "Thinking about death helps us focus more clearly on what truly matters. It is important to stop allowing digital distractions, online entertainment, and virtual interactions to keep stealing the irreplaceable hours we should dedicate to this blessing called life. You will never be able to relive the days that have already passed.",
+    "author": "Unknown"
+  },
+  {
+    "id": 6,
+    "text": "No one wants to be the richest person in the cemetery.",
+    "author": "Unknown"
+  },
+  {
+    "id": 7,
+    "text": "We are the architects of our own destiny, and the things that happen to us are often the result of what we have planted.",
+    "author": "Unknown"
+  },
+  {
+    "id": 8,
+    "text": "Avoiding reality will eventually destroy you and those who trust you. It is not normal to give your time, energy, and effort to everyone and everything. Stop pretending. Stop hiding behind excuses. Face your life. Face your decisions. Face your calling.",
+    "author": "Unknown"
+  },
+  {
+    "id": 9,
+    "text": "We do not need everyone's support. We just need to focus on ourselves, solve our problems, and find Christ. This road may be full of loneliness, but wherever you go, God is with you, and you need to pray and be grateful for that. I need to trust that even in the middle of the storm, God is working with me.",
+    "author": "Unknown"
+  },
+  {
+    "id": 10,
+    "text": "Energy is the real currency, and by using our energy to create and give, we will eventually receive what we put out. What we share can be love, knowledge, motivation, wisdom, or solutions. You just need to be patient and trust what has been planted in your heart.",
+    "author": "Unknown"
+  },
+  {
+    "id": 11,
+    "text": "The amount of good things in your life depends on your ability to notice them.",
+    "author": "Unknown"
+  },
+  {
+    "id": 12,
+    "text": "If you feel like you are running in circles, you need to stop and observe what God wants from you.",
+    "author": "Unknown"
   }
 ]

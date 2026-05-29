@@ -22,7 +22,7 @@ export default function HomeScreen() {
         style={styles.button}
         onPress={() => setCurrent(randomPhrase())}
       >
-        <Text style={styles.buttonText}>otra frase</Text>
+        <Text style={styles.buttonText}>Read something else</Text>
       </TouchableOpacity>
     </View>
   );
